@@ -14136,7 +14136,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 186.69 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -14316,7 +14316,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 15K OHM 1% 1/3W 0603"
 			(at 224.79 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -14338,7 +14338,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-3EKF1502V"
+		(property "MPN" "ERJ-PA3F1502V"
 			(at 224.79 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -14419,7 +14419,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X5R 0603"
 			(at 20.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -14441,7 +14441,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B225KP8NNNC"
+		(property "MPN" "CL10A225KP8NNNC"
 			(at 20.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -14599,7 +14599,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 186.69 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14702,7 +14702,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 252.73 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15136,7 +15136,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 100PF 50V C0G/NP0 0603"
 			(at 218.44 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15158,7 +15158,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101FB81PNC"
+		(property "MPN" "CL10C101JB8NNNC"
 			(at 218.44 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15393,7 +15393,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 35.56 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15415,7 +15415,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 35.56 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15727,7 +15727,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15749,7 +15749,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16061,7 +16061,7 @@
 				)
 			)
 		)
-		(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
+		(property "Description" "IC REG BUCK ADJ 2A SOT23-5"
 			(at 199.39 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -16248,7 +16248,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 2.2UH 2.6A 66 MOHM SMD"
 			(at 212.09 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -16451,7 +16451,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X5R 0603"
 			(at 261.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -16473,7 +16473,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B225KP8NNNC"
+		(property "MPN" "CL10A225KP8NNNC"
 			(at 261.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -16785,7 +16785,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 243.84 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -16886,7 +16886,7 @@
 				)
 			)
 		)
-		(property "Description" "ECP5 FPGA, 84K LUTs, 1.2V, BGA-381"
+		(property "Description" "IC FPGA 205 I/O 381CABGA"
 			(at 92.71 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -18203,7 +18203,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 153.67 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -18225,7 +18225,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 153.67 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -18304,7 +18304,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 3.3K OHM 1% 1/10W 0603"
 			(at 232.41 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -18407,7 +18407,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 252.73 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -18510,7 +18510,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 27.94 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -18532,7 +18532,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 27.94 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -18690,7 +18690,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X5R 0603"
 			(at 261.62 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -18712,7 +18712,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B225KP8NNNC"
+		(property "MPN" "CL10A225KP8NNNC"
 			(at 261.62 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -18793,7 +18793,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X5R 0603"
 			(at 261.62 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -18815,7 +18815,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B225KP8NNNC"
+		(property "MPN" "CL10A225KP8NNNC"
 			(at 261.62 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -18896,7 +18896,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 100PF 50V C0G/NP0 0603"
 			(at 218.44 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -18918,7 +18918,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101FB81PNC"
+		(property "MPN" "CL10C101JB8NNNC"
 			(at 218.44 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -18999,7 +18999,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 15K OHM 1% 1/3W 0603"
 			(at 224.79 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -19021,7 +19021,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-3EKF1502V"
+		(property "MPN" "ERJ-PA3F1502V"
 			(at 224.79 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -19254,7 +19254,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 18K OHM 1% 1/10W 0603"
 			(at 232.41 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -19588,7 +19588,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 100PF 50V C0G/NP0 0603"
 			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -19610,7 +19610,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101FB81PNC"
+		(property "MPN" "CL10C101JB8NNNC"
 			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -20076,7 +20076,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 243.84 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -20256,7 +20256,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X5R 0603"
 			(at 166.37 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -20278,7 +20278,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B225KP8NNNC"
+		(property "MPN" "CL10A225KP8NNNC"
 			(at 166.37 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -20359,7 +20359,7 @@
 				)
 			)
 		)
-		(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
+		(property "Description" "IC REG BUCK ADJ 2A SOT23-5"
 			(at 199.39 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -21010,7 +21010,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 166.37 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -21032,7 +21032,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 166.37 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -21190,7 +21190,7 @@
 				)
 			)
 		)
-		(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
+		(property "Description" "IC REG BUCK ADJ 2A SOT23-5"
 			(at 199.39 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21302,7 +21302,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 252.73 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21403,7 +21403,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 2.2UH 2.6A 66 MOHM SMD"
 			(at 212.09 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -21814,7 +21814,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 186.69 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -21994,7 +21994,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 157.48 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22016,7 +22016,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 157.48 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22097,7 +22097,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 22UF 10V X5R 0603"
 			(at 243.84 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -22354,7 +22354,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 15K OHM 1% 1/3W 0603"
 			(at 224.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -22376,7 +22376,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-3EKF1502V"
+		(property "MPN" "ERJ-PA3F1502V"
 			(at 224.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -22457,7 +22457,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 144.78 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -22479,7 +22479,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 144.78 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -22560,7 +22560,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X5R 0603"
 			(at 162.56 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -22582,7 +22582,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B225KP8NNNC"
+		(property "MPN" "CL10A225KP8NNNC"
 			(at 162.56 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -22971,7 +22971,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 148.59 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -22993,7 +22993,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 148.59 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -23072,7 +23072,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 2.2UH 2.6A 66 MOHM SMD"
 			(at 212.09 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -23173,7 +23173,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
 			(at 232.41 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -23276,7 +23276,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 148.59 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -23298,7 +23298,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 148.59 49.53 0)
 			(hide yes)
 			(show_name no)

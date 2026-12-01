@@ -160,289 +160,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND24"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Y"
-				(at 3.175 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Crystal_GND24"
-				(at 3.175 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Four pin crystal, GND on pins 2 and 4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
-				(at 0 -12.7 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
-				(at 0 -15.24 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "quartz ceramic resonator oscillator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Crystal*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Crystal_GND24_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.032 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -1.27) (xy -2.032 1.27)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.143 2.54)
-					(end 1.143 -2.54)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -1.27) (xy 2.032 1.27)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Crystal_GND24_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(hide yes)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:FerriteBead"
 			(pin_numbers
 				(hide yes)
@@ -9795,6 +9512,278 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Gil:Crystal_GND2_4PIN"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND2_4PIN"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2"
+				(at -0.254 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND2_4PIN_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.556) (xy 0 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND2_4PIN_1_1"
+				(pin input line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "E/D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 5.08 270)
+					(length 1.27)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -14262,7 +14251,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 165.1 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -14365,7 +14354,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 36.83 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14387,7 +14376,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 36.83 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14468,7 +14457,7 @@
 				)
 			)
 		)
-		(property "Description" "Full Speed USB to Full Handshake UART, QFN-20"
+		(property "Description" "IC USB SERIAL FULL UART 20QFN"
 			(at 101.6 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -14712,7 +14701,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 76.2 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -14816,7 +14805,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 82.55 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -14925,7 +14914,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 715 OHM 1% 1/10W 0603"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15029,7 +15018,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 171.45 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -15132,7 +15121,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 78.74 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -15154,7 +15143,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 78.74 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -15324,7 +15313,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 4.7UF 35V X5R 0603"
 			(at 85.09 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -15346,7 +15335,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A475KP8NNNC"
+		(property "MPN" "CL10A475KL8NRNC"
 			(at 85.09 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -15379,9 +15368,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Crystal_GND24")
+		(lib_id "Gil:Crystal_GND2_4PIN")
 		(at 256.54 133.35 0)
-		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15401,7 +15389,7 @@
 			)
 		)
 		(property "Value" "50MHz"
-			(at 250.19 135.89 0)
+			(at 250.444 135.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15432,8 +15420,8 @@
 				)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4"
-			(at 256.54 133.35 0)
+		(property "Description" "XTAL OSC XO 50.0000MHZ HCMOS SMD"
+			(at 256.286 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15700,7 +15688,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only Type-C Receptacle connector"
+		(property "Description" "CONN RCP USB2.0 TYP C 16P SMD RA"
 			(at 34.29 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -15935,7 +15923,7 @@
 				)
 			)
 		)
-		(property "Description" "ECP5 FPGA, 84K LUTs, 1.2V, BGA-381"
+		(property "Description" "IC FPGA 205 I/O 381CABGA"
 			(at 135.89 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -17258,7 +17246,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED GREEN CLEAR 2SMD"
 			(at 57.15 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17533,7 +17521,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 1.1K OHM 5% 1/10W 0603"
 			(at 118.11 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17555,7 +17543,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-3EKF1101V"
+		(property "MPN" "ERJ-3GEYJ112V"
 			(at 118.11 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17796,7 +17784,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED RED CLEAR 1608 SMD"
 			(at 156.21 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -17997,7 +17985,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
 			(at 102.87 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -18100,7 +18088,7 @@
 				)
 			)
 		)
-		(property "Description" "ECP5 FPGA, 84K LUTs, 1.2V, BGA-381"
+		(property "Description" "IC FPGA 205 I/O 381CABGA"
 			(at 240.03 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -19506,7 +19494,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 27 OHM 1% 1/10W 0603"
 			(at 71.12 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -19697,7 +19685,7 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
+		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 12V"
 			(at 251.46 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -19806,7 +19794,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 5.1K OHM 1% 1/10W 0603"
 			(at 52.07 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -19913,7 +19901,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
 			(at 179.07 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -20097,7 +20085,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
 			(at 186.69 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -20201,7 +20189,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 95.25 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -20387,7 +20375,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 10000PF 100V X7R 0603"
 			(at 20.32 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -20409,7 +20397,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNWC"
+		(property "MPN" "CL10B103KC8NNNC"
 			(at 20.32 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -20650,7 +20638,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 330 OHM 1% 1/10W 0603"
 			(at 138.43 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -20919,7 +20907,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 82.55 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -20941,7 +20929,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 82.55 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21028,7 +21016,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 27 OHM 1% 1/10W 0603"
 			(at 64.77 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -21220,7 +21208,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED RED CLEAR 1608 SMD"
 			(at 68.58 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -21335,7 +21323,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 158.75 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -21438,7 +21426,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 113.03 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -21460,7 +21448,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 113.03 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -21547,7 +21535,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 93.98 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -21569,7 +21557,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 93.98 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -22041,7 +22029,7 @@
 				)
 			)
 		)
-		(property "Description" "SPI Serial EEPROM, DIP-8/SOIC-8/TSSOP-8"
+		(property "Description" "IC FLASH 128MBIT SPI/QUAD 8WSON"
 			(at 41.91 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22063,7 +22051,7 @@
 				)
 			)
 		)
-		(property "MPN" "IS25LP128-JKLE"
+		(property "MPN" "IS25LP128-JLLE"
 			(at 41.91 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22242,7 +22230,7 @@
 				)
 			)
 		)
-		(property "Description" "ECP5 FPGA, 84K LUTs, 1.2V, BGA-381"
+		(property "Description" "IC FPGA 205 I/O 381CABGA"
 			(at 279.4 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -23642,7 +23630,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 5.1K OHM 1% 1/10W 0603"
 			(at 59.69 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -23751,7 +23739,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 330 OHM 1% 1/10W 0603"
 			(at 134.62 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -23860,7 +23848,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 100K OHM 1% 1/3W 0603"
 			(at 26.67 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -23882,7 +23870,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-3EKF1003V"
+		(property "MPN" "ERJ-PA3F1003V"
 			(at 26.67 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -24206,7 +24194,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 242.57 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -24228,7 +24216,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNWC"
+		(property "MPN" "CL10B104KA8WPNC"
 			(at 242.57 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -24552,7 +24540,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED YELLOW CLEAR 2SMD"
 			(at 147.32 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -24672,7 +24660,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 750 OHM 1% 1/10W 0603"
 			(at 147.32 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -24781,7 +24769,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED GREEN CLEAR 2SMD"
 			(at 138.43 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -24977,7 +24965,7 @@
 				)
 			)
 		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+		(property "Description" "PTC RESET FUSE 16V 750MA 1812"
 			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -25163,7 +25151,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 1.6K OHM 1% 1/10W 0603"
 			(at 156.21 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -25515,7 +25503,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 130 OHM 1% 1/10W 0603"
 			(at 242.57 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -25622,7 +25610,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 10K OHM 1% 1/10W 0603"
 			(at 87.63 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -25808,7 +25796,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED BLUE CLEAR 2SMD"
 			(at 134.62 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26003,7 +25991,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead"
+		(property "Description" "FERRITE BEAD 600 OHM 0805 1LN"
 			(at 74.93 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -26189,7 +26177,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 715 OHM 1% 1/10W 0603"
 			(at 57.15 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -26294,7 +26282,7 @@
 				)
 			)
 		)
-		(property "Description" "NPN transistor, base/emitter/collector"
+		(property "Description" "TRANS NPN 40V 0.6A SOT-323"
 			(at 59.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -26422,7 +26410,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 10000PF 100V X7R 0603"
 			(at 66.04 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -26444,7 +26432,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNWC"
+		(property "MPN" "CL10B103KC8NNNC"
 			(at 66.04 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -26615,7 +26603,7 @@
 				)
 			)
 		)
-		(property "Description" "ECP5 FPGA, 84K LUTs, 1.2V, BGA-381"
+		(property "Description" "IC FPGA 205 I/O 381CABGA"
 			(at 175.26 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -27933,7 +27921,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES SMD 1.1K OHM 5% 1/10W 0603"
 			(at 110.49 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -27955,7 +27943,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-3EKF1101V"
+		(property "MPN" "ERJ-3GEYJ112V"
 			(at 110.49 25.4 0)
 			(hide yes)
 			(show_name no)
