@@ -8787,6 +8787,19 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 14.732 18.288 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "396a599a-a50c-462a-b4ca-176f4d263d0f")
+	)
 	(text "(15k/3.3k+1)*0.6V = 3.32V"
 		(exclude_from_sim no)
 		(at 219.71 83.82 0)
@@ -8826,6 +8839,8 @@
 		(effects
 			(font
 				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 			(justify left bottom)
 		)

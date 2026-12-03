@@ -10307,6 +10307,8 @@
 		(effects
 			(font
 				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
@@ -10314,10 +10316,12 @@
 	)
 	(text "Extension"
 		(exclude_from_sim no)
-		(at 130.81 19.05 0)
+		(at 128.016 19.05 0)
 		(effects
 			(font
 				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
@@ -10336,10 +10340,12 @@
 	)
 	(text "RAM & Extension Connector"
 		(exclude_from_sim no)
-		(at 180.34 172.72 0)
+		(at 179.578 172.72 0)
 		(effects
 			(font
 				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
@@ -11553,7 +11559,7 @@
 		)
 		(stroke
 			(width 0)
-			(type default)
+			(type dash)
 		)
 		(uuid "8a8c6f01-21bd-43d2-ae6f-a453363c7462")
 	)
