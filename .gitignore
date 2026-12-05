@@ -4,6 +4,7 @@
 .history
 # Temporary files
 *.000
+*.lck
 *.bak
 *.bck
 *.lck
