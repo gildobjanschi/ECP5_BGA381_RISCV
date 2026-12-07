@@ -8822,6 +8822,17 @@
 		)
 		(uuid "455fc1ba-cc28-4194-aaa7-dd09b842abc7")
 	)
+	(text "2.0"
+		(exclude_from_sim no)
+		(at 268.224 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8411576d-37f8-47e8-a58d-a6b7daed182b")
+	)
 	(text "(15k/4.7k+1)*0.6V = 2.51V"
 		(exclude_from_sim no)
 		(at 219.71 55.88 0)

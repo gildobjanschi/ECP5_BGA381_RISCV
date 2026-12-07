@@ -105,7 +105,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "ECP5 Hi-Speed USB Board"
+	(text "ECP5 Board"
 		(exclude_from_sim no)
 		(at 187.96 190.5 0)
 		(effects
@@ -121,24 +121,15 @@
 		(at 179.07 173.99 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
 		(uuid "395c6a31-ab84-42ce-b664-b5a970b7a83d")
 	)
-	(text "Virgil Dobjanschi"
-		(exclude_from_sim no)
-		(at 179.07 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4bc41e29-ac9e-4c21-815d-d132d940e4c2")
-	)
-	(text "1.0"
+	(text "2.0"
 		(exclude_from_sim no)
 		(at 269.24 194.31 0)
 		(effects

@@ -14739,7 +14739,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 		(layer "F.Cu")
 		(uuid "94a64390-1bee-4aee-8a55-713611d11a6d")
-		(at 126.8 78.15 90)
+		(at 126.8 94.1 90)
 		(descr "THT pad as test Point, diameter 2.0mm, hole diameter 1.0mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP2"
@@ -25595,7 +25595,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 		(layer "F.Cu")
 		(uuid "eb924869-d5e7-49bc-accb-919f2696e394")
-		(at 130.8 78.15 90)
+		(at 130.8 94.1 90)
 		(descr "THT pad as test Point, diameter 2.0mm, hole diameter 1.0mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP1"
@@ -30978,8 +30978,8 @@
 		(layer "Edge.Cuts")
 		(uuid "ad2dab54-fc49-464c-b297-3dbd51243f69")
 	)
-	(gr_text "v2\nECP5-85F"
-		(at 128.9 94.05 0)
+	(gr_text "v2.0\nECP5-85F"
+		(at 129.4 78.4 0)
 		(layer "F.SilkS" knockout)
 		(uuid "d46b1aea-4080-4e6e-a692-b7b3f3626872")
 		(effects
@@ -31189,7 +31189,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 128.85 78.1 90)
+		(at 128.85 94.05 90)
 		(layer "F.SilkS" knockout)
 		(uuid "24f76e5f-8497-4f0a-87d5-4cbf25491391")
 		(effects

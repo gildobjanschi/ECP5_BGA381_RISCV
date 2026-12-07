@@ -10327,6 +10327,17 @@
 		)
 		(uuid "7a93f265-2e3c-46ec-814d-a61aa0949859")
 	)
+	(text "2.0"
+		(exclude_from_sim no)
+		(at 268.224 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f2c251c-cfcc-4400-b18b-a9b8bedd3704")
+	)
 	(text "IS61WV204816BLL-10BLI (10nS SRAM)\n(pin compatible)"
 		(exclude_from_sim no)
 		(at 66.04 19.05 0)

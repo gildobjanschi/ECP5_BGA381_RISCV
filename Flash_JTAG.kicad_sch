@@ -10978,6 +10978,17 @@
 		)
 		(uuid "ed7e120f-3ff0-4728-87d6-b8fa4ff9221a")
 	)
+	(text "2.0"
+		(exclude_from_sim no)
+		(at 268.478 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5816ee9-0648-41ef-84dd-2341bee9385b")
+	)
 	(junction
 		(at 85.09 95.25)
 		(diameter 0)
