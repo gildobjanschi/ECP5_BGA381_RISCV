@@ -5,130 +5,6 @@
 	(uuid "0c86a1bf-b999-4e6f-84cb-2337b17f401f")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:TestPoint_Alt"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint_Alt"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point (alternative shape)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_Alt_0_1"
-				(polyline
-					(pts
-						(xy 0 2.54) (xy -0.762 3.302) (xy 0 4.064) (xy 0.762 3.302) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_Alt_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -14118,7 +13994,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0121f570-b76d-4dcf-94d9-3b4c0c545529")
-		(property "Reference" "C31"
+		(property "Reference" "C26"
 			(at 181.61 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14204,7 +14080,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C31")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -14221,7 +14097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01234e6b-8eca-4969-812d-701e02dc27ae")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR0105"
 			(at 199.39 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14281,7 +14157,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR079")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -14298,7 +14174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "035aa601-5fae-4468-ad9b-bbab9841b625")
-		(property "Reference" "R35"
+		(property "Reference" "R28"
 			(at 226.06 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14384,7 +14260,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "R35")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -14401,7 +14277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04ecec85-ad29-495e-8819-66631ad7b8d3")
-		(property "Reference" "C21"
+		(property "Reference" "C13"
 			(at 15.24 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14487,7 +14363,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C21")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -14504,7 +14380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09b0c5c8-ef48-4c50-9ece-c8e17cabc532")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0103"
 			(at 186.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -14564,7 +14440,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0104")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -14581,7 +14457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09d5ba10-e5b9-4490-b108-b248302c5cc6")
-		(property "Reference" "C20"
+		(property "Reference" "C25"
 			(at 181.61 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14667,7 +14543,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C20")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -14684,7 +14560,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1115d16a-e686-4bd3-8c64-19a1b0f292be")
-		(property "Reference" "C29"
+		(property "Reference" "C35"
 			(at 247.65 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14770,107 +14646,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Alt")
-		(at 29.21 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "143501f0-7437-4a2e-9f01-2b0c12a56ced")
-		(property "Reference" "TP2"
-			(at 30.48 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 30.48 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 34.29 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 29.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5001"
-			(at 29.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone Electronics"
-			(at 29.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "51f9119b-dfdb-4d33-96df-5f5e05d70ff6")
-		)
-		(instances
-			(project "ECP5"
-				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "TP2")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -14887,7 +14663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14f25660-edb3-4062-a1f0-f6b6a2b04f86")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR095"
 			(at 166.37 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -14947,7 +14723,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR071")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -14964,7 +14740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1df4c67c-0123-442b-b8d6-7b140f6273fe")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR071"
 			(at 35.56 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15024,7 +14800,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR083")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -15041,7 +14817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f84e369-a28a-4159-a30c-6d419045c9be")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR0102"
 			(at 186.69 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -15101,7 +14877,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0100")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -15118,7 +14894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "289970a5-a57c-4735-90d8-764cc937a896")
-		(property "Reference" "C27"
+		(property "Reference" "C29"
 			(at 213.36 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15204,7 +14980,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C27")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -15221,7 +14997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e0b3f60-9fa7-4215-8d06-cd9b71680729")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0101"
 			(at 186.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -15281,7 +15057,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR095")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -15298,7 +15074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3084c920-8227-4463-8305-476a91f3d63c")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0104"
 			(at 186.69 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15358,7 +15134,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0106")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -15375,7 +15151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3105bd2f-bbea-4303-b4e1-d01695942822")
-		(property "Reference" "C23"
+		(property "Reference" "C15"
 			(at 30.48 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15461,7 +15237,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C23")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -15478,7 +15254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "318a1a3d-1a21-4edd-9362-8e1f8f623f29")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR0111"
 			(at 252.73 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -15538,84 +15314,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR073")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 19.05 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "36c0e395-e4a7-487f-aeea-bcb0749551cf")
-		(property "Reference" "#PWR097"
-			(at 19.05 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 19.05 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 19.05 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 19.05 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 19.05 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4cd129d1-5f59-436e-b2d8-01a491ead051")
-		)
-		(instances
-			(project "ECP5"
-				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR097")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -15632,7 +15331,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ac2a2ee-5910-4d5b-8626-bb17ef4b5d0a")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR081"
 			(at 138.43 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15692,7 +15391,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0109")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -15709,7 +15408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4010a9f2-4b2a-4cb1-9fd6-eb6434afac6c")
-		(property "Reference" "C14"
+		(property "Reference" "C20"
 			(at 152.4 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15795,7 +15494,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C14")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -15812,7 +15511,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "486376a7-33c3-4976-a62b-06b9ad248d66")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR087"
 			(at 148.59 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -15872,7 +15571,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR092")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -15889,7 +15588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48c13d8a-3d0d-4f82-8c05-99a39db42ef0")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR086"
 			(at 148.59 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15949,7 +15648,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR085")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -15966,7 +15665,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cda49ca-2990-43e1-b3e8-6e4e112fa0b3")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0106"
 			(at 199.39 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -16026,7 +15725,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0101")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -16155,7 +15854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56cb59b1-671c-4584-91d5-e04fbf0026c2")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR0108"
 			(at 243.84 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16215,7 +15914,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR080")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -16323,106 +16022,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Alt")
-		(at 19.05 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59903ca7-7937-4a76-a37e-bd045563ac69")
-		(property "Reference" "TP1"
-			(at 20.32 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 20.32 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 24.13 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 24.13 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 19.05 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5001"
-			(at 19.05 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone Electronics"
-			(at 19.05 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06dbc21a-eb83-49d0-8261-d327024541e8")
-		)
-		(instances
-			(project "ECP5"
-				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 261.62 62.23 0)
 		(unit 1)
@@ -16433,7 +16032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5acd8d91-d9f9-4b1f-9551-ff49b8de843c")
-		(property "Reference" "C30"
+		(property "Reference" "C38"
 			(at 256.54 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16519,7 +16118,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C30")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -16536,7 +16135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d276c64-72ab-4cb4-a7b0-f4e9ebe310be")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR073"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16596,7 +16195,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR084")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -16690,7 +16289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "608bb597-fa36-46fc-bf75-f0afb4d2114d")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR079"
 			(at 138.43 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -16750,7 +16349,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR099")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -16767,7 +16366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6431b89c-514e-4426-a479-fa6f0f57d3b5")
-		(property "Reference" "C28"
+		(property "Reference" "C32"
 			(at 238.76 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16853,7 +16452,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C28")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -16870,7 +16469,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6701224d-1460-465a-a520-726708f4f0a7")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 57.15 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18091,7 +17690,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -18185,7 +17784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69c0c1a0-25dc-4d94-ab74-0fef13a72e08")
-		(property "Reference" "C38"
+		(property "Reference" "C19"
 			(at 148.59 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18271,7 +17870,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C38")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -18288,7 +17887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a894125-f3b6-4243-ae04-049babe26ad3")
-		(property "Reference" "R38"
+		(property "Reference" "R32"
 			(at 232.41 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18372,7 +17971,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "R38")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -18389,7 +17988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b082853-dcd2-4021-9f26-73df930961e7")
-		(property "Reference" "C34"
+		(property "Reference" "C36"
 			(at 247.65 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18475,7 +18074,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C34")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -18492,7 +18091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6df97008-8bd1-4125-b222-2851063de1da")
-		(property "Reference" "C22"
+		(property "Reference" "C14"
 			(at 22.86 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18578,7 +18177,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C22")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -18595,7 +18194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e400bc0-147b-4d92-b03e-3fc5ead601d5")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR0112"
 			(at 252.73 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18655,7 +18254,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR096")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -18672,7 +18271,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e9c4059-ba17-4f7d-b423-2a41f8887896")
-		(property "Reference" "C35"
+		(property "Reference" "C39"
 			(at 256.54 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18758,7 +18357,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C35")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -18775,7 +18374,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70c1c566-9106-42c9-9d22-afa170f03907")
-		(property "Reference" "C19"
+		(property "Reference" "C37"
 			(at 256.54 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18861,7 +18460,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C19")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -18878,7 +18477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ac2345a-9ed2-407b-9dac-1e01b10fbf19")
-		(property "Reference" "C16"
+		(property "Reference" "C28"
 			(at 213.36 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18964,7 +18563,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C16")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -18981,7 +18580,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bcc71b8-86aa-4ac0-9f9d-f21ad7e962ee")
-		(property "Reference" "R37"
+		(property "Reference" "R29"
 			(at 226.06 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19067,7 +18666,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "R37")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -19084,7 +18683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81802a05-72d2-48ed-a234-325c567de66f")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR068"
 			(at 20.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -19144,7 +18743,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR089")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -19161,7 +18760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8308c014-6a36-41f7-95df-642b9d9ed08e")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR074"
 			(at 82.55 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -19221,7 +18820,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0115")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -19238,7 +18837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86d28178-32ca-4b5b-91f1-8f7a987e99d4")
-		(property "Reference" "R34"
+		(property "Reference" "R30"
 			(at 232.41 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19322,7 +18921,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "R34")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -19339,7 +18938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "887fc2ac-0f50-4274-87fd-fae004417bea")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR069"
 			(at 27.94 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -19399,7 +18998,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR082")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -19416,7 +19015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88aa80af-0c36-44c1-ab30-eb62131e0bdf")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR084"
 			(at 148.59 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -19476,7 +19075,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR069")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -19493,7 +19092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "894f6efa-1721-48ec-bd84-3c9c4475fd2a")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR089"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -19553,7 +19152,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR070")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -19570,7 +19169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b228f84-00db-487a-aca1-359df82857ee")
-		(property "Reference" "C32"
+		(property "Reference" "C30"
 			(at 213.36 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19656,7 +19255,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C32")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -19673,7 +19272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b87fa16-e458-43a8-8ad5-20ed1de2e03d")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR094"
 			(at 162.56 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -19733,7 +19332,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0114")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -19750,7 +19349,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8da0dab3-0b51-4aef-a5dc-aa7ff7f15f9f")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR096"
 			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -19810,7 +19409,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR074")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -19827,7 +19426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8dbdc727-1c34-4166-b7ce-a5e2ce95f95f")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR072"
 			(at 35.56 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -19887,7 +19486,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR091")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -19904,7 +19503,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ed07baf-96b4-4975-92f0-429c4e7fce8c")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR080"
 			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -19964,7 +19563,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0103")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -19981,7 +19580,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "928cde2a-0edb-4bc7-bc4e-1937c36f5388")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR085"
 			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -20041,7 +19640,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR075")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -20161,7 +19760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97678d33-477e-4506-b988-b681a02754bb")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR097"
 			(at 166.37 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -20221,7 +19820,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR087")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -20238,7 +19837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97e848cc-1ec7-44e1-a4d1-1bf1eff59b19")
-		(property "Reference" "C26"
+		(property "Reference" "C24"
 			(at 161.29 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20324,7 +19923,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C26")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -20453,7 +20052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e060c87-0535-443b-bf5f-420fe760273f")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR093"
 			(at 162.56 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20513,7 +20112,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0111")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -20530,7 +20129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fbd5ce6-1126-4978-bb4c-e6bfc54436e1")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0113"
 			(at 252.73 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20590,7 +20189,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0105")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -20607,7 +20206,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a301a1a6-573a-45f7-a6c0-e90266c30cba")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR082"
 			(at 138.43 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -20667,7 +20266,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0110")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -20684,7 +20283,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6ada5fe-f7fc-4f4c-af47-bd45323f8ffa")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR067"
 			(at 20.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -20744,7 +20343,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR081")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -20761,7 +20360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa8da4bb-5e86-4b17-8599-cd2540fc7135")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0109"
 			(at 243.84 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20821,7 +20420,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0102")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -20838,7 +20437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aab16b50-5408-400e-ae66-a908d95851d5")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR092"
 			(at 157.48 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -20898,7 +20497,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR093")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -20992,7 +20591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "acb12ed1-6c8a-4c71-b7a7-f7516f733e52")
-		(property "Reference" "C15"
+		(property "Reference" "C23"
 			(at 161.29 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21078,7 +20677,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C15")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -21095,7 +20694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ada67dda-5a8d-493d-b318-7ced76987450")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR083"
 			(at 144.78 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -21155,7 +20754,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0112")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -21284,7 +20883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b60a979e-718c-4335-9c50-a20b45e63c95")
-		(property "Reference" "C18"
+		(property "Reference" "C34"
 			(at 247.65 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21370,7 +20969,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C18")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -21488,7 +21087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0a12464-1fff-4cf6-b0c9-61300ae1a074")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR090"
 			(at 157.48 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -21548,84 +21147,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 29.21 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c24d03ed-8ea1-4932-a244-47a0b75e0457")
-		(property "Reference" "#PWR098"
-			(at 29.21 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 29.21 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 29.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 29.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dcdcd490-5fe5-408c-b36f-6fc2ace391cb")
-		)
-		(instances
-			(project "ECP5"
-				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR098")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -21719,7 +21241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c72469c7-13d3-44dd-a3d9-b76f4cd28da4")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR075"
 			(at 102.87 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -21779,7 +21301,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0116")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -21796,7 +21318,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cbd7c6cb-0f9e-403a-a48e-8c08600ca580")
-		(property "Reference" "C36"
+		(property "Reference" "C27"
 			(at 181.61 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21882,7 +21404,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C36")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -21899,7 +21421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc45c32d-f366-4543-8a6d-092c76b99321")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR070"
 			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21959,7 +21481,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR090")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -21976,7 +21498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd7dd3eb-0027-499f-b376-774ff3a27084")
-		(property "Reference" "C25"
+		(property "Reference" "C21"
 			(at 152.4 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22062,7 +21584,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C25")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -22079,7 +21601,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d21ca686-48b8-4442-9de3-06bbcf05c27a")
-		(property "Reference" "C17"
+		(property "Reference" "C31"
 			(at 238.76 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22165,7 +21687,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C17")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -22182,7 +21704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "decf797c-2982-4a18-87b8-641a11222b5f")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR091"
 			(at 157.48 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22242,7 +21764,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR086")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -22259,7 +21781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dee0ed58-3f60-4760-8b64-212f6b5a2a26")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR099"
 			(at 186.69 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -22319,7 +21841,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR072")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -22336,7 +21858,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dfcff560-79c1-4be3-8a7e-1ccbc5e8ca83")
-		(property "Reference" "R33"
+		(property "Reference" "R27"
 			(at 226.06 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22422,7 +21944,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "R33")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -22439,7 +21961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dff1725a-e1e3-42fa-8602-8d57d9c8bbdd")
-		(property "Reference" "C37"
+		(property "Reference" "C16"
 			(at 139.7 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22525,7 +22047,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C37")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -22542,7 +22064,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3b64344-3dd6-4c6d-83fb-389a642606a9")
-		(property "Reference" "C39"
+		(property "Reference" "C22"
 			(at 157.48 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22628,7 +22150,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C39")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -22645,7 +22167,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4a6d85b-4baf-490b-b74a-d4dc446c65fd")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR088"
 			(at 153.67 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -22705,7 +22227,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0113")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -22799,7 +22321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec7b986a-a4a4-49fc-833c-536e6de09b61")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR098"
 			(at 166.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -22859,7 +22381,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR094")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -22876,7 +22398,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed19ae0f-b49b-4729-be36-118666b6ce97")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR078"
 			(at 138.43 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -22936,7 +22458,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR088")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -22953,7 +22475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ede0cd07-b149-4c18-88a6-1492804dbdef")
-		(property "Reference" "C13"
+		(property "Reference" "C17"
 			(at 143.51 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23039,7 +22561,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C13")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -23157,7 +22679,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f78e0acf-e36d-4831-a5e2-a83de9ac5d0f")
-		(property "Reference" "R36"
+		(property "Reference" "R31"
 			(at 232.41 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23241,7 +22763,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "R36")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -23258,7 +22780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8821751-7ca5-4c2a-84bd-83724c293848")
-		(property "Reference" "C24"
+		(property "Reference" "C18"
 			(at 143.51 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23344,7 +22866,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "C24")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -23361,7 +22883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f90c9b02-31f0-43c7-bcc7-71daeedbf908")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR0100"
 			(at 186.69 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23421,7 +22943,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR078")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -23438,7 +22960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbcb86f1-0f3a-496a-a19b-e9eb9c293030")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0110"
 			(at 243.84 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -23498,7 +23020,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR0108")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -23515,7 +23037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe602806-c885-4727-8a53-ca068422a482")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR076"
 			(at 138.43 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -23575,7 +23097,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/d4871c6f-5bfa-4c2f-974f-e0c5a76f0fb0"
-					(reference "#PWR068")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)

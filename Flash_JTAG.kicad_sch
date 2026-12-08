@@ -5,6 +5,409 @@
 	(uuid "bd22cefb-c49f-4751-aa61-543373425ade")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -11148,6 +11551,10 @@
 		(uuid "081f56d1-aa3a-4249-b2b8-5b9665665c70")
 	)
 	(no_connect
+		(at 269.24 34.29)
+		(uuid "0aa57a15-d100-47d8-9050-96df810081ca")
+	)
+	(no_connect
 		(at 269.24 46.99)
 		(uuid "0fc74a7e-c5e5-4975-b723-8d48cd0a79ef")
 	)
@@ -11208,8 +11615,16 @@
 		(uuid "49963ce4-a97c-4f05-8cf1-776fefc4ba93")
 	)
 	(no_connect
+		(at 269.24 49.53)
+		(uuid "522713f2-e777-49f9-93c2-d408c6976235")
+	)
+	(no_connect
 		(at 149.86 33.02)
 		(uuid "5de80e64-bb2a-4395-baf5-f3ddef4693d0")
+	)
+	(no_connect
+		(at 269.24 31.75)
+		(uuid "60d9a4ac-4db7-46ff-a51d-bbfbc073ca06")
 	)
 	(no_connect
 		(at 229.87 92.71)
@@ -11218,6 +11633,14 @@
 	(no_connect
 		(at 269.24 59.69)
 		(uuid "6525f581-f398-4dbb-b0a3-e64dd6113011")
+	)
+	(no_connect
+		(at 229.87 100.33)
+		(uuid "65f8c963-b7dd-4011-afc4-d2b77ab6f02d")
+	)
+	(no_connect
+		(at 269.24 52.07)
+		(uuid "6d7a1307-d376-4a74-ad1b-f521d5ae6545")
 	)
 	(no_connect
 		(at 229.87 44.45)
@@ -11278,6 +11701,10 @@
 	(no_connect
 		(at 229.87 31.75)
 		(uuid "983d053d-fa9c-4d2a-91e9-04e06e7e3395")
+	)
+	(no_connect
+		(at 229.87 105.41)
+		(uuid "98b04ad8-6a8e-4d83-a2da-ccd83ede9c61")
 	)
 	(no_connect
 		(at 229.87 29.21)
@@ -11593,16 +12020,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 52.07) (xy 269.24 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2936a9a6-6f22-4928-910c-1d0355da9b1b")
-	)
-	(wire
-		(pts
 			(xy 251.46 133.35) (xy 251.46 127)
 		)
 		(stroke
@@ -11790,6 +12207,16 @@
 			(type default)
 		)
 		(uuid "5232ba9a-7fdb-4082-b2c1-f818189295c5")
+	)
+	(wire
+		(pts
+			(xy 92.71 60.96) (xy 92.71 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53359ed6-7eb3-4ba7-a684-8a75b560e811")
 	)
 	(wire
 		(pts
@@ -11983,6 +12410,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 60.96) (xy 92.71 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5da7a2-f14b-4016-985b-d1db980d6a55")
+	)
+	(wire
+		(pts
 			(xy 119.38 127) (xy 120.65 127)
 		)
 		(stroke
@@ -12050,6 +12487,16 @@
 			(type default)
 		)
 		(uuid "7ad97f19-80b3-49ae-a46f-c24b22533342")
+	)
+	(wire
+		(pts
+			(xy 93.98 76.2) (xy 92.71 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c30efa2-8c03-4e27-b879-5008bad47364")
 	)
 	(wire
 		(pts
@@ -12313,13 +12760,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 105.41) (xy 229.87 105.41)
+			(xy 176.53 127) (xy 176.53 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aa647cd5-4d1b-4eb3-84b3-d5727adcaee9")
+		(uuid "aa417ae2-0d99-4f5e-9224-220057fe0d57")
 	)
 	(wire
 		(pts
@@ -12333,13 +12780,13 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 34.29) (xy 269.24 34.29)
+			(xy 92.71 76.2) (xy 92.71 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af13c2de-5349-48d1-8762-b6ea43cd6f90")
+		(uuid "acc79b8f-7886-47ef-84e6-afa66932b414")
 	)
 	(wire
 		(pts
@@ -12410,16 +12857,6 @@
 			(type default)
 		)
 		(uuid "b66b2558-0d2e-46e8-b083-901a5b920d4b")
-	)
-	(wire
-		(pts
-			(xy 228.6 100.33) (xy 229.87 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b70e1318-5ca7-4f08-9746-b33dfb9a5eb3")
 	)
 	(wire
 		(pts
@@ -12613,16 +13050,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 49.53) (xy 269.24 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc54762c-5a31-4a61-84ea-a6fb3fae63b5")
-	)
-	(wire
-		(pts
 			(xy 78.74 118.11) (xy 78.74 116.84)
 		)
 		(stroke
@@ -12790,16 +13217,6 @@
 			(type default)
 		)
 		(uuid "e3e3651a-597a-4e59-bec7-3237ef2e11d3")
-	)
-	(wire
-		(pts
-			(xy 267.97 31.75) (xy 269.24 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4944c0d-096d-4648-8b5a-e42c9dc077b2")
 	)
 	(wire
 		(pts
@@ -13203,30 +13620,6 @@
 			)
 		)
 	)
-	(global_label "LED_4"
-		(shape output)
-		(at 267.97 34.29 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "10c42dfd-cd51-4cc8-900a-2e3f4dde67d4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.3606 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "FLASH_MOSI"
 		(shape input)
 		(at 53.34 71.12 0)
@@ -13248,6 +13641,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "FLASH_SCK"
+		(shape input)
+		(at 93.98 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "16e034d1-8762-45b3-ba39-e0caf9b492a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.5324 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -13320,30 +13737,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "LED_2"
-		(shape output)
-		(at 228.6 105.41 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "22753f96-90d4-43d4-ba17-6f5d27aa4161")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 219.9906 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -13491,30 +13884,6 @@
 			)
 		)
 	)
-	(global_label "LED_7"
-		(shape output)
-		(at 267.97 49.53 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50e0e5f0-0899-451b-9607-e7c142eac043")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.3606 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "~{FLASH_DTR}"
 		(shape output)
 		(at 120.65 134.62 0)
@@ -13587,9 +13956,9 @@
 			)
 		)
 	)
-	(global_label "LED_3"
-		(shape output)
-		(at 228.6 100.33 180)
+	(global_label "FTDI_TXD"
+		(shape input)
+		(at 176.53 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13597,33 +13966,9 @@
 			)
 			(justify right)
 		)
-		(uuid "6eecbad1-89df-42ac-aff2-e7dece8b8c33")
+		(uuid "70a5d7cb-cc7b-4199-936b-869c4fb451a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 219.9906 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED_5"
-		(shape output)
-		(at 267.97 31.75 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "70864947-0483-451d-8627-375a3ba7564f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.3606 31.75 0)
+			(at 165.1991 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13683,6 +14028,78 @@
 			)
 		)
 	)
+	(global_label "FTDI_RXD"
+		(shape input)
+		(at 176.53 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c45cacc-9337-4f09-b4d1-fc915b1a2ca7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.8967 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{FLASH_HOLD}"
+		(shape input)
+		(at 93.98 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d3c4489-fd5a-4c02-9618-f68a5b695fbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.7459 68.6594 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{FLASH_CS}"
+		(shape input)
+		(at 93.98 53.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7dcacf40-508a-4330-ab3c-9b2c8acb0e6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.2255 53.4194 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "JTAG_TCK"
 		(shape input)
 		(at 158.75 105.41 180)
@@ -13696,6 +14113,30 @@
 		(uuid "7e366469-9a5f-47c3-8a6e-9f5a13079d21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 147.5679 105.4894 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "FLASH_MISO"
+		(shape input)
+		(at 93.98 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "84614d12-dcce-4da4-8038-13bdf8a85493")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.6857 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13768,30 +14209,6 @@
 		(uuid "9782cdc9-01e5-4a38-9f80-e9a44542b83e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 15.2459 71.1994 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED_6"
-		(shape output)
-		(at 267.97 52.07 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a084b383-0599-47fe-b183-ea6dfd5169eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.3606 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14019,6 +14436,30 @@
 			)
 		)
 	)
+	(global_label "~{FLASH_WP}"
+		(shape input)
+		(at 93.98 58.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ed46d9a3-762e-427c-98f3-996dc097dfa1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.9836 58.4994 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "FTDI_TXDEN"
 		(shape input)
 		(at 267.97 85.09 180)
@@ -14115,6 +14556,30 @@
 			)
 		)
 	)
+	(global_label "FLASH_MOSI"
+		(shape input)
+		(at 93.98 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9b48d16-6fd1-47ab-9d79-53f988f891e2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.6857 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "FLASH_MISO"
 		(shape output)
 		(at 53.34 73.66 0)
@@ -14150,7 +14615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01617588-72ab-47e5-8bda-a5114323d226")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR09"
 			(at 57.15 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -14210,7 +14675,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR01")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -14228,7 +14693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06635a4f-d75b-435e-bcf1-1ccc14d2cfff")
-		(property "Reference" "R7"
+		(property "Reference" "R20"
 			(at 163.83 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14314,7 +14779,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R7")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -14331,7 +14796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0bca18a8-737b-44c8-aec2-7ec2b444d24a")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 31.75 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14417,7 +14882,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -14434,7 +14899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ce17aa7-ae2c-4582-a01d-c75ff59a3f3e")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 87.63 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14577,7 +15042,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "U3")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -14600,7 +15065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d4ff40f-3537-4952-aeeb-53ef71100606")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR06"
 			(at 41.91 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14660,7 +15125,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR014")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -14678,7 +15143,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d915107-74b5-4f0c-8faf-40b9dd1bbfc6")
-		(property "Reference" "R13"
+		(property "Reference" "R8"
 			(at 74.93 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14764,7 +15229,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R13")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -14782,7 +15247,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12b019d8-1b07-4ff4-83fb-84a234709a67")
-		(property "Reference" "R19"
+		(property "Reference" "R9"
 			(at 81.28 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14868,7 +15333,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R19")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -14891,7 +15356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22c99f57-307e-495d-a91f-d734dae3a5ee")
-		(property "Reference" "R12"
+		(property "Reference" "R6"
 			(at 69.85 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14977,7 +15442,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R12")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -14995,7 +15460,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23198ad2-30de-4e57-a1dc-9057c6bf7c25")
-		(property "Reference" "R8"
+		(property "Reference" "R21"
 			(at 170.18 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15081,7 +15546,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R8")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -15098,7 +15563,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "245f4561-2eef-40e7-9356-14b251f8ba92")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at 73.66 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15184,7 +15649,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C6")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -15207,7 +15672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26c43c38-1e6a-43bd-9ef7-685c50f93c31")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR013"
 			(at 66.04 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -15267,7 +15732,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR025")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -15290,7 +15755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27310b4f-46b3-45ac-88d2-22b03fc68a7d")
-		(property "Reference" "C2"
+		(property "Reference" "C6"
 			(at 80.01 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15376,7 +15841,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C2")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -15589,7 +16054,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3015f9a0-f615-454f-9d55-91b5fd70b260")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR039"
 			(at 165.1 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -15649,7 +16114,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR010")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -15819,7 +16284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38d0784e-cf05-450b-ad77-9a2600dba32b")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR034"
 			(at 151.13 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15879,7 +16344,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR029")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -15902,7 +16367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3cd1f8ed-a4d0-4d23-a738-04f8a2b87422")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 135.89 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17123,7 +17588,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "U1")
+					(reference "U3")
 					(unit 8)
 				)
 			)
@@ -17140,7 +17605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4109663e-4020-46e1-abb9-d5560198661e")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR012"
 			(at 59.69 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -17200,7 +17665,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR040")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -17337,7 +17802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43334237-ad6d-40a7-9a6f-165355acefa3")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR029"
 			(at 113.03 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -17397,7 +17862,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR023")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -17420,7 +17885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45560ce9-21e8-452d-86a2-fb63bee848dd")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR030"
 			(at 118.11 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17480,7 +17945,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR07")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -17498,7 +17963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4765f933-dbfc-43e5-957e-b10442ea1b37")
-		(property "Reference" "R5"
+		(property "Reference" "R14"
 			(at 116.84 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17584,7 +18049,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R5")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -17601,7 +18066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "483fb37c-c994-46e5-b36e-8315b7c56f25")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR036"
 			(at 156.21 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -17661,7 +18126,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR030")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -17678,7 +18143,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48423658-6946-49f8-8b31-7435f8c16939")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR02"
 			(at 26.67 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -17738,7 +18203,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR038")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -17761,7 +18226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a24015d-7386-494f-8fff-461e549ea513")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 157.48 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17858,7 +18323,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -17964,7 +18429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52116d4f-23a5-4cc4-acde-0bb0ac602d2b")
-		(property "Reference" "R3"
+		(property "Reference" "R12"
 			(at 99.06 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18048,7 +18513,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R3")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -18065,7 +18530,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ade76d4-735b-4380-8773-0a906b68e73a")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 237.49 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19288,7 +19753,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "U1")
+					(reference "U3")
 					(unit 3)
 				)
 			)
@@ -19305,7 +19770,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b95fff9-e4a2-4cf8-b866-cb7ba4c936df")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR01"
 			(at 20.32 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -19365,7 +19830,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR037")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -19388,7 +19853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5bd9dd00-bf32-49bf-a8bd-37765894fa71")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR018"
 			(at 82.55 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -19448,7 +19913,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR041")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -19471,7 +19936,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e935322-804e-427d-a884-5ac2dde72b71")
-		(property "Reference" "R14"
+		(property "Reference" "R7"
 			(at 72.39 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19557,13 +20022,120 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R14")
+					(reference "R7")
 					(unit 1)
 				)
 			)
 			(project "FT231X"
 				(path "/accfaf9a-cb7c-4493-ac0a-f3be68f8eeae"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 181.61 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "603aeff4-f3a1-422a-9355-24ec28111b96")
+		(property "Reference" "J4"
+			(at 184.15 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 184.15 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 181.61 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CONN HEADER VERT 3POS 2.54MM"
+			(at 181.61 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "78511-403HLF"
+			(at 181.61 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol FCI"
+			(at 181.61 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce92a730-52a3-4a24-a0e1-1ce5db07a336")
+		)
+		(pin "2"
+			(uuid "24f9482e-1b42-4a0b-8710-0161422431ad")
+		)
+		(pin "3"
+			(uuid "5c2364cb-4fc7-439b-ad87-8ba0ef3712d3")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -19580,7 +20152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63a5f522-9df3-47e7-b0ce-d2a55fbc15fb")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR045"
 			(at 242.57 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19640,7 +20212,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR035")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -19771,7 +20343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68f143a0-69b8-435d-9e57-a6828e53120f")
-		(property "Reference" "R22"
+		(property "Reference" "R2"
 			(at 53.34 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19857,7 +20429,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R22")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -19880,7 +20452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69f92151-0b99-428a-bb40-43f20338078a")
-		(property "Reference" "R9"
+		(property "Reference" "R22"
 			(at 175.26 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19964,7 +20536,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R9")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -19981,7 +20553,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e498462-bfa5-4c1b-bdc2-154e4d1d83a0")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR08"
 			(at 52.07 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -20041,7 +20613,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR039")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -20064,7 +20636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f8cb0c7-6de2-48dd-9a49-9f722a8a2a62")
-		(property "Reference" "R10"
+		(property "Reference" "R23"
 			(at 182.88 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20148,7 +20720,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R10")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -20166,7 +20738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "702c1649-2bc6-4cc8-beeb-4100638f8006")
-		(property "Reference" "R2"
+		(property "Reference" "R11"
 			(at 93.98 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20252,7 +20824,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R2")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -20269,7 +20841,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "715f7cd7-9c21-4132-a04c-9d2e124a22ce")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR019"
 			(at 85.09 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -20329,7 +20901,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR021")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -20352,7 +20924,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "718faadb-8b28-4206-8cae-0588acb16d08")
-		(property "Reference" "C9"
+		(property "Reference" "C1"
 			(at 15.24 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20438,7 +21010,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C9")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -20461,7 +21033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "740752f7-16a7-4c67-bcbe-30a92e3860ec")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR04"
 			(at 36.83 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -20521,7 +21093,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR017")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -20538,7 +21110,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7711aa2e-f82b-4527-a931-da95326393af")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR046"
 			(at 256.54 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -20598,7 +21170,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR027")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -20724,7 +21296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bb133e7-16f1-4ae9-a1b9-49685508ce3d")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR040"
 			(at 171.45 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -20784,7 +21356,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR011")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -20801,7 +21373,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d8c547f-22bd-4c2d-bc51-bfdb35720d58")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR032"
 			(at 134.62 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -20861,7 +21433,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR043")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -20884,7 +21456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e0d12d8-b617-4017-8d0d-8ba2fa71045e")
-		(property "Reference" "C8"
+		(property "Reference" "C5"
 			(at 77.47 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20970,7 +21542,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C8")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -20993,7 +21565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "826ea0b4-e741-48f7-9125-2be635b7304e")
-		(property "Reference" "R15"
+		(property "Reference" "R5"
 			(at 63.5 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21079,7 +21651,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R15")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -21102,7 +21674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "856d4348-2ec1-42e0-89fd-3aa95e0ad0b4")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR025"
 			(at 101.6 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -21162,13 +21734,90 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR042")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
 			(project "FT231X"
 				(path "/accfaf9a-cb7c-4493-ac0a-f3be68f8eeae"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b61ae5b-5985-467e-80a4-743ce89a8e99")
+		(property "Reference" "#PWR021"
+			(at 92.71 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "799d0b94-77e0-4811-9e32-4b442ee3f945")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -21300,7 +21949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f670d3e-7ca8-4c7d-b0c5-6536ac112975")
-		(property "Reference" "R6"
+		(property "Reference" "R19"
 			(at 157.48 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21386,7 +22035,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R6")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -21403,7 +22052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90b99b4b-4384-4c5e-9a4c-1e42629a1f50")
-		(property "Reference" "C4"
+		(property "Reference" "C8"
 			(at 107.95 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21489,13 +22138,90 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C4")
+					(reference "C8")
 					(unit 1)
 				)
 			)
 			(project "FT231X"
 				(path "/accfaf9a-cb7c-4493-ac0a-f3be68f8eeae"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 176.53 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91beace4-1df3-43a1-976f-155e289309ea")
+		(property "Reference" "#PWR041"
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 176.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a1d31ea-f78a-4c72-a0f0-40b51fcd230f")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -21512,7 +22238,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94edfaab-e48d-48db-b9f8-f8f6696f04c9")
-		(property "Reference" "C3"
+		(property "Reference" "C7"
 			(at 88.9 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21598,7 +22324,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C3")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -21621,7 +22347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "963b666e-a6fa-4a25-91c2-8f25e1d4f342")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR014"
 			(at 68.58 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -21681,7 +22407,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR02")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -21698,7 +22424,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98c8a190-58ab-4674-b9f8-8a9a84cd48f6")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR042"
 			(at 179.07 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -21758,7 +22484,117 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR012")
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 99.06 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a3a1b07-cdd2-4148-aa02-dc31575fe99a")
+		(property "Reference" "J2"
+			(at 101.6 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 101.6 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 99.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CONN HEADER VERT 4POS 2.54MM"
+			(at 99.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "78511-404HLF"
+			(at 99.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol FCI"
+			(at 99.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d5d4247-4138-4b85-a752-fa198c92d904")
+		)
+		(pin "4"
+			(uuid "91a2521e-c26e-42b6-8f92-41325a5fee05")
+		)
+		(pin "2"
+			(uuid "2d91d55f-6836-4f71-bbdd-154fd277ac9d")
+		)
+		(pin "3"
+			(uuid "6d91ffb1-b4d9-4b6d-a849-f60c0661d34d")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -21775,7 +22611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b6614e0-70e4-4268-baed-df1e0d7f7a37")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR011"
 			(at 58.42 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -21835,7 +22671,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR019")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -21852,7 +22688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d776aca-b68c-41c9-b271-303ce38138a2")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR010"
 			(at 57.15 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -21912,7 +22748,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR015")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -21929,7 +22765,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ed73cf9-2e47-463f-b54e-2d89fc7b68c5")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR044"
 			(at 242.57 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -21989,7 +22825,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR031")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -22006,7 +22842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fae1bd7-5b9b-4169-ad67-e9bd3b84f22f")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 43.18 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22113,7 +22949,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -22130,7 +22966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a13914aa-d436-4a95-84cc-7fe7479946f4")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR038"
 			(at 158.75 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -22190,7 +23026,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR09")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -22207,7 +23043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a409b2b5-c570-4d96-bcd2-f64a1081f477")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 276.86 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23430,7 +24266,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "U1")
+					(reference "U3")
 					(unit 6)
 				)
 			)
@@ -23447,7 +24283,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4f1e574-c517-43a4-bf98-39daf6c36787")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR043"
 			(at 186.69 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -23507,7 +24343,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR013")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -23524,7 +24360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6d85da2-86c3-41a8-b7a8-8e3b511a70a0")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR017"
 			(at 86.36 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -23584,13 +24420,90 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR033")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
 			(project "FT231X"
 				(path "/accfaf9a-cb7c-4493-ac0a-f3be68f8eeae"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa72c008-318a-439d-a87d-4e9ce871a902")
+		(property "Reference" "#PWR022"
+			(at 92.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ad2d44c-6a7a-418a-9690-3f00c962400b")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -23607,7 +24520,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aae5af6f-82f4-4396-84a5-dff8ed6df917")
-		(property "Reference" "R23"
+		(property "Reference" "R4"
 			(at 60.96 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23693,7 +24606,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R23")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -23716,7 +24629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae1944e9-4e8b-4cd4-9776-b8395d9aa857")
-		(property "Reference" "R24"
+		(property "Reference" "R15"
 			(at 135.89 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23802,7 +24715,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R24")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -23825,7 +24738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae9b24f7-7cf0-47ec-a2bf-4533a6d6d79b")
-		(property "Reference" "R21"
+		(property "Reference" "R1"
 			(at 27.94 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23911,7 +24824,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R21")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -23934,7 +24847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af74cbd9-5adf-43bc-a94a-8bf1844eb046")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR024"
 			(at 95.25 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -23994,7 +24907,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR04")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -24011,7 +24924,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1d2ce2d-2b1a-48d5-acc2-bbad128b0761")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR037"
 			(at 156.21 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -24071,7 +24984,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR034")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -24094,7 +25007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7397403-7a2e-4443-8aff-bae9b7909fdc")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR031"
 			(at 119.38 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -24154,7 +25067,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR016")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -24171,7 +25084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b755a36d-fbde-4ca5-9131-c01b1743cc78")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 237.49 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24257,7 +25170,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -24274,7 +25187,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b977601c-3f56-4b4a-a467-4b5d885ba5e9")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR020"
 			(at 87.63 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -24334,7 +25247,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR03")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -24351,7 +25264,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc63dce5-f0df-4e77-bbc1-92a98a6a4d34")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR033"
 			(at 142.24 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -24411,7 +25324,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR028")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -24434,7 +25347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be009af5-f047-4053-bf43-9da6755c2ce8")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR023"
 			(at 93.98 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -24494,7 +25407,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR022")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -24517,7 +25430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be8c52d3-c1ae-4853-b7ed-946d9357a62d")
-		(property "Reference" "D4"
+		(property "Reference" "D5"
 			(at 148.59 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24614,7 +25527,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "D4")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -24746,7 +25659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c221258d-b24d-4c37-9db1-e3b9411f89d4")
-		(property "Reference" "D3"
+		(property "Reference" "D4"
 			(at 139.7 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24843,7 +25756,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "D3")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -24866,7 +25779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2497bc6-b805-47be-88c8-111c908d28dc")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR07"
 			(at 43.18 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -24926,7 +25839,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR018")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -25051,7 +25964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c46db4c9-dd8b-4198-8056-d3cb0fb24700")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR05"
 			(at 39.37 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -25111,7 +26024,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR0117")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -25237,7 +26150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca9be9cf-44f2-48ec-8796-ab717791a4fe")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR027"
 			(at 107.95 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -25297,7 +26210,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR020")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -25320,7 +26233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cad37de6-bff6-4e45-8e44-0d287a68939f")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR03"
 			(at 34.29 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -25380,7 +26293,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR036")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -25403,7 +26316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd37c77f-3d21-424f-a443-4c62117a82b7")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR026"
 			(at 102.87 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -25463,7 +26376,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR05")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -25480,7 +26393,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0e1b3f8-38e3-4086-9f10-7886f9279d52")
-		(property "Reference" "R20"
+		(property "Reference" "R24"
 			(at 243.84 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25566,7 +26479,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R20")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -25589,7 +26502,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5775938-04d7-4494-bcf1-8f706010358d")
-		(property "Reference" "R1"
+		(property "Reference" "R10"
 			(at 83.82 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25673,7 +26586,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R1")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -25690,7 +26603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d76381f0-10fb-425e-b3b4-30ae2cff34f8")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR016"
 			(at 86.36 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -25750,7 +26663,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR024")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -25773,7 +26686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db53d802-21e6-45ce-8b5d-5ffaa9258cfa")
-		(property "Reference" "D6"
+		(property "Reference" "D3"
 			(at 135.89 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25870,7 +26783,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "D6")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -25893,7 +26806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc1ae0c2-08f0-4e0b-99ca-08bf82aa28a2")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR047"
 			(at 256.54 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -25953,7 +26866,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR032")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -26077,7 +26990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e46ed5c1-724c-41c8-870a-425b546c434e")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR028"
 			(at 110.49 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -26137,7 +27050,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR06")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -26154,7 +27067,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88d9fa9-52fc-461c-aa7d-a49efafc2385")
-		(property "Reference" "R11"
+		(property "Reference" "R3"
 			(at 58.42 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26240,7 +27153,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R11")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -26387,7 +27300,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f27cb8ea-9dc5-42ba-8253-3343d1e3964b")
-		(property "Reference" "C5"
+		(property "Reference" "C3"
 			(at 60.96 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26473,7 +27386,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "C5")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -26496,7 +27409,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f58ee2a0-21d7-4c37-9be6-246df8728f5b")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR015"
 			(at 78.74 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -26556,7 +27469,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR026")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -26580,7 +27493,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa3ef0cc-5d3f-4fb5-ae67-82814740e4bc")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 173.99 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27803,7 +28716,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "U1")
+					(reference "U3")
 					(unit 9)
 				)
 			)
@@ -27820,7 +28733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "faa1f91a-aa9e-476c-a6fb-08cf9185e04a")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR035"
 			(at 152.4 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -27880,7 +28793,117 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR08")
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 99.06 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe9e61aa-b476-4df3-8140-a2fc609d159a")
+		(property "Reference" "J3"
+			(at 101.6 71.1199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 101.6 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 99.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CONN HEADER VERT 4POS 2.54MM"
+			(at 99.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "78511-404HLF"
+			(at 99.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol FCI"
+			(at 99.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b6001ad-ac45-4ada-a6ba-f9565f69b7a0")
+		)
+		(pin "4"
+			(uuid "48469712-dbb6-47d3-910c-d1b380e94935")
+		)
+		(pin "2"
+			(uuid "4a66925e-e7e6-407c-b1d3-511f9e1e554e")
+		)
+		(pin "3"
+			(uuid "1c66cc83-35fa-4e3b-b507-65076ff7bf2e")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -27898,7 +28921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fea86bc5-70e6-40ae-82be-e4f3b20b96dc")
-		(property "Reference" "R4"
+		(property "Reference" "R13"
 			(at 109.22 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27984,7 +29007,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "R4")
+					(reference "R13")
 					(unit 1)
 				)
 			)
