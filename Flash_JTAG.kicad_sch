@@ -11615,10 +11615,6 @@
 		(uuid "49963ce4-a97c-4f05-8cf1-776fefc4ba93")
 	)
 	(no_connect
-		(at 269.24 49.53)
-		(uuid "522713f2-e777-49f9-93c2-d408c6976235")
-	)
-	(no_connect
 		(at 149.86 33.02)
 		(uuid "5de80e64-bb2a-4395-baf5-f3ddef4693d0")
 	)
@@ -11850,6 +11846,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 160.02) (xy 259.08 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c098b35-27ea-4f8d-ac5b-b54b77db617e")
+	)
+	(wire
+		(pts
 			(xy 49.53 121.92) (xy 59.69 121.92)
 		)
 		(stroke
@@ -11857,6 +11863,16 @@
 			(type default)
 		)
 		(uuid "0fd5e550-9e6b-48f2-85d1-cccf1fe7fe69")
+	)
+	(wire
+		(pts
+			(xy 259.08 162.56) (xy 262.89 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "103b84ef-485c-4540-b57f-b115a544d373")
 	)
 	(wire
 		(pts
@@ -12020,6 +12036,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 151.13) (xy 259.08 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cc57dd1-cb10-4747-837b-4750eceb0a30")
+	)
+	(wire
+		(pts
 			(xy 251.46 133.35) (xy 251.46 127)
 		)
 		(stroke
@@ -12090,7 +12116,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 162.56) (xy 246.38 162.56)
+			(xy 227.33 162.56) (xy 231.14 162.56)
 		)
 		(stroke
 			(width 0)
@@ -12140,7 +12166,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 151.13) (xy 242.57 152.4)
+			(xy 227.33 151.13) (xy 227.33 152.4)
 		)
 		(stroke
 			(width 0)
@@ -12187,6 +12213,16 @@
 			(type default)
 		)
 		(uuid "4a6b5486-108b-4526-84e8-207e4e4d0ae3")
+	)
+	(wire
+		(pts
+			(xy 273.05 162.56) (xy 275.59 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c04d605-0706-4f53-8b3c-85dcc09f01cf")
 	)
 	(wire
 		(pts
@@ -12760,6 +12796,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 49.53) (xy 269.24 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a90bc1a0-3ffa-4348-bcda-40aef1686bbd")
+	)
+	(wire
+		(pts
 			(xy 176.53 127) (xy 176.53 128.27)
 		)
 		(stroke
@@ -12960,7 +13006,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 160.02) (xy 242.57 162.56)
+			(xy 227.33 160.02) (xy 227.33 162.56)
 		)
 		(stroke
 			(width 0)
@@ -13130,7 +13176,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 162.56) (xy 259.08 162.56)
+			(xy 241.3 162.56) (xy 243.84 162.56)
 		)
 		(stroke
 			(width 0)
@@ -13644,6 +13690,30 @@
 			)
 		)
 	)
+	(global_label "BTN_1"
+		(shape input)
+		(at 267.97 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "12cc6c8f-b62f-45f3-81ba-49c37d0e5f85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.2396 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "FLASH_SCK"
 		(shape input)
 		(at 93.98 71.12 180)
@@ -14004,9 +14074,9 @@
 			)
 		)
 	)
-	(global_label "BTN"
+	(global_label "BTN_0"
 		(shape output)
-		(at 259.08 162.56 0)
+		(at 243.84 162.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14016,7 +14086,7 @@
 		)
 		(uuid "74b79bcc-2dd9-4e5e-8f79-e7c518a4a6fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.6333 162.56 0)
+			(at 252.5704 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14121,6 +14191,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BTN_1"
+		(shape output)
+		(at 275.59 162.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84369505-68a2-4f1b-adbc-b01ce1d193ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 284.3204 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -14244,7 +14338,7 @@
 			)
 		)
 	)
-	(global_label "BTN"
+	(global_label "BTN_0"
 		(shape input)
 		(at 267.97 100.33 180)
 		(fields_autoplaced yes)
@@ -14256,7 +14350,7 @@
 		)
 		(uuid "b0101906-7fbd-4b54-af66-cae1a7c06a28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 261.4167 100.33 0)
+			(at 259.2396 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20143,7 +20237,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 242.57 151.13 0)
+		(at 227.33 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20152,8 +20246,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63a5f522-9df3-47e7-b0ce-d2a55fbc15fb")
-		(property "Reference" "#PWR045"
-			(at 242.57 154.94 0)
+		(property "Reference" "#PWR044"
+			(at 227.33 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20164,7 +20258,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 242.57 147.32 0)
+			(at 227.33 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20174,7 +20268,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 151.13 0)
+			(at 227.33 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20185,7 +20279,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 151.13 0)
+			(at 227.33 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20196,7 +20290,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 242.57 151.13 0)
+			(at 227.33 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20212,7 +20306,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR045")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -20226,7 +20320,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 251.46 162.56 0)
+		(at 236.22 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20237,7 +20331,7 @@
 		(fields_autoplaced yes)
 		(uuid "664c6f12-2bda-4a38-8464-2d4568eb140c")
 		(property "Reference" "SW1"
-			(at 251.46 154.94 0)
+			(at 236.22 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20246,8 +20340,8 @@
 				)
 			)
 		)
-		(property "Value" "User"
-			(at 251.46 157.48 0)
+		(property "Value" "Reset"
+			(at 236.22 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20257,7 +20351,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
-			(at 251.46 157.48 0)
+			(at 236.22 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20268,7 +20362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 157.48 0)
+			(at 236.22 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20278,8 +20372,8 @@
 				)
 			)
 		)
-		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 12V"
-			(at 251.46 162.56 0)
+		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 12V (RED)"
+			(at 236.22 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20290,7 +20384,7 @@
 			)
 		)
 		(property "MPN" "PTS645SK43SMTR92 LFS"
-			(at 251.46 162.56 0)
+			(at 236.22 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20301,7 +20395,7 @@
 			)
 		)
 		(property "Manufacturer" "C&K"
-			(at 251.46 162.56 0)
+			(at 236.22 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22765,7 +22859,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ed73cf9-2e47-463f-b54e-2d89fc7b68c5")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR045"
 			(at 242.57 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -22825,7 +22919,7 @@
 		(instances
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
-					(reference "#PWR044")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -25177,6 +25271,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 259.08 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9554347-7b5b-4e37-9358-b467e43aa25e")
+		(property "Reference" "R25"
+			(at 260.35 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "130"
+			(at 260.35 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 260.096 156.464 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES SMD 130 OHM 1% 1/10W 0603"
+			(at 259.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic Electronic Components"
+			(at 259.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-3EKF1300V"
+			(at 259.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34b0d0e2-35e4-4c27-a306-0f15972327b3")
+		)
+		(pin "2"
+			(uuid "eb8c37e9-3349-4e73-8610-1e07f21cd9dc")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 87.63 21.59 0)
 		(unit 1)
@@ -25649,6 +25846,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 259.08 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bfd7772c-963e-4ced-b4de-7222b6b8a4a2")
+		(property "Reference" "#PWR048"
+			(at 259.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 259.08 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 259.08 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7835334-fac3-4a2c-9a80-6e5b8b041ca7")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 138.43 134.62 90)
 		(unit 1)
@@ -25840,6 +26114,108 @@
 			(project "ECP5"
 				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 267.97 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2dc245c-a091-433f-b72f-4d0c5a91bd2e")
+		(property "Reference" "SW2"
+			(at 267.97 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "User"
+			(at 267.97 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+			(at 267.97 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 12V (BLUE)"
+			(at 267.97 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645SM43SMTR92 LFS"
+			(at 267.97 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 267.97 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0e38124-dc0d-4a41-bf38-a13120c0f813")
+		)
+		(pin "2"
+			(uuid "a44ce6ab-4f8c-402f-a4c5-62263ebcfe70")
+		)
+		(instances
+			(project "ECP5"
+				(path "/968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a/919fa5b5-f44c-44b7-837c-a6f22883e1e0"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -26384,7 +26760,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 242.57 156.21 0)
+		(at 227.33 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26394,7 +26770,7 @@
 		(dnp no)
 		(uuid "d0e1b3f8-38e3-4086-9f10-7886f9279d52")
 		(property "Reference" "R24"
-			(at 243.84 154.94 0)
+			(at 228.6 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26405,7 +26781,7 @@
 			)
 		)
 		(property "Value" "130"
-			(at 243.84 157.48 0)
+			(at 228.6 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26416,7 +26792,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 243.586 156.464 90)
+			(at 228.346 156.464 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26427,7 +26803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 156.21 0)
+			(at 227.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26438,7 +26814,7 @@
 			)
 		)
 		(property "Description" "RES SMD 130 OHM 1% 1/10W 0603"
-			(at 242.57 156.21 0)
+			(at 227.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26449,7 +26825,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 242.57 156.21 0)
+			(at 227.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26460,7 +26836,7 @@
 			)
 		)
 		(property "MPN" "ERJ-3EKF1300V"
-			(at 242.57 156.21 0)
+			(at 227.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
