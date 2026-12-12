@@ -1,0 +1,24 @@
+### Footprint positions - created on 2026-12-12T14:58:00 ###
+### Printed by KiCad version 10.0.8
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val       Package                 PosX       PosY       Rot  Side
+C1        10nF      C_0603_1608Metric    53.8500   -38.6000  -90.0000  bottom
+C8        100nF     C_0603_1608Metric    37.0000   -30.6000   90.0000  bottom
+C10       2.2µF     C_0603_1608Metric     3.0000   -32.4000   90.0000  bottom
+C11       100nF     C_0603_1608Metric    12.2000   -32.4000  -90.0000  bottom
+C12       100nF     C_0603_1608Metric     4.8000   -32.4000   90.0000  bottom
+C13       2.2µF     C_0603_1608Metric    22.2000   -27.2000   90.0000  bottom
+C14       100nF     C_0603_1608Metric    20.6000   -27.2000   90.0000  bottom
+C15       100nF     C_0603_1608Metric    23.8000   -27.2000   90.0000  bottom
+C16       100nF     C_0603_1608Metric    19.0000   -27.2000   90.0000  bottom
+C17       100nF     C_0603_1608Metric    19.6000   -37.0000  -90.0000  bottom
+C18       100nF     C_0603_1608Metric    18.4000   -32.2000  180.0000  bottom
+C19       100nF     C_0603_1608Metric    25.4000   -27.2000   90.0000  bottom
+C20       100nF     C_0603_1608Metric    24.8000   -36.6000  -90.0000  bottom
+C21       100nF     C_0603_1608Metric    25.6000   -32.2000    0.0000  bottom
+C22       2.2µF     C_0603_1608Metric    21.4000   -38.2000  -90.0000  bottom
+C23       100nF     C_0603_1608Metric    28.2000   -30.4000  -90.0000  bottom
+C24       2.2µF     C_0603_1608Metric    23.0000   -38.2000  -90.0000  bottom
+R1        100K      R_0603_1608Metric    51.3500   -38.6000  -90.0000  bottom
+## End

@@ -123,6 +123,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(aux_axis_origin 121.8 69.4)
 		(grid_origin 121.8 69.4)
 		(pcbplotparams
@@ -157,9 +158,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../../Desktop/")
+			(outputdirectory "Fabrication 12-12-2026/")
 		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
@@ -29912,8 +29913,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "SLP"
-		(at 175.85 82.45 0)
+	(gr_text "USB"
+		(at 175.75 82.45 0)
 		(layer "F.SilkS" knockout)
 		(uuid "e2edeea4-a2ff-412c-9fd6-4e27fbee9195")
 		(effects
